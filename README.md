@@ -55,7 +55,7 @@ Dabei lerne ich besonders:
 
 ## Aktuell lerne ich
 
-- Deutsch B1/B2
+- Deutsch im B2-Berufssprachkurs
 - C# und Softwarearchitektur
 - Unity Editor Tools
 - Git/GitHub im Projektalltag
@@ -65,7 +65,7 @@ Dabei lerne ich besonders:
 
 ## Deutsch & Ausbildung
 
-Aktuell besuche ich einen B1-Deutschkurs. Meine B1-Prüfung ist am 18.07. geplant. Mein Ziel ist B2 bis zum Ausbildungsbeginn.
+Meine Deutschkenntnisse auf B1-Niveau sind durch den Deutsch-Test für Zuwanderer (DTZ) nachgewiesen. Zurzeit besuche ich einen B2-Berufssprachkurs.
 
 Ich möchte meine praktischen Erfahrungen in einem Unternehmen professionell weiterentwickeln und langfristig im IT-Bereich arbeiten.
 
