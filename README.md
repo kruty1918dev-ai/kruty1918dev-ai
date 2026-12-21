@@ -46,7 +46,7 @@ Dabei lerne ich besonders:
 
 ## Weitere Projekte
 
-- **Arduino MP3 Player** — Hardware-/Elektronik-Lernprojekt mit Display, Tastensteuerung, Lautstärkeregelung und Ladefunktion
+- **MP3-Player**: Selbst gebauter und getesteter Audioplayer. Die Wiedergabe funktioniert weiterhin; das Display ist später ausgefallen.
 - **Fun and Ball** — Unity-Spielprojekt mit Gameplay-Logik, Spielmechaniken und Levelstruktur
 - **2D Tile Generator** — Unity-Prototyp für prozedurale 2D-Weltgenerierung
 - **2D Hexagon Generator** — Unity-Prototyp für Hex-Grid-Logik und Nachbarschaftsprüfung
